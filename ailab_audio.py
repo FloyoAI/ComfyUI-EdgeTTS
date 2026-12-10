@@ -109,9 +109,7 @@ class Save_Audio:
             return ("", audio, { "ui": { "audio": [] } })
 
 NODE_CLASS_MAPPINGS = {
-    "Save_Audio": Save_Audio
 }
 
 NODE_DISPLAY_NAME_MAPPINGS = {
-    "Save_Audio": "Save Audio 🔊"
 }
